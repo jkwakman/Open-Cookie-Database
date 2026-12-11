@@ -871,7 +871,7 @@
             "category": "Analytics",
             "cookie": "__utmz",
             "domain": "",
-            "description": "Contains information about the traffic source or campaign that directed user to the website. The cookie is set when the GA.js javascript is loaded and updated when data is sent to the Google Anaytics server",
+            "description": "Contains information about the traffic source or campaign that directed user to the website. The cookie is set when the GA.js javascript is loaded and updated when data is sent to the Google Analytics server",
             "retentionPeriod": "6 months after last activity",
             "dataController": "Google",
             "privacyLink": "https://business.safety.google/privacy/",
@@ -25985,6 +25985,41 @@
             "retentionPeriod": "60 minutes (set in the plugin settings)",
             "dataController": "PixelYourSite",
             "privacyLink": "https://www.pixelyoursite.com/privacy-policy",
+            "wildcardMatch": "0"
+        }
+    ],
+    "QorteQs": [
+        {
+            "id": "514dfe50-08f0-4908-850b-ad13107586b3",
+            "category": "Marketing",
+            "cookie": "nn_vid",
+            "domain": "",
+            "description": "Anonymous visitor identifier set by the QorteQs email marketing tracker, only after consent. Links the pages and products viewed to the same visitor, and to their contact once known (email link, log-in, order), to trigger email scenarios such as abandoned cart reminders. Also kept in local storage.",
+            "retentionPeriod": "13 months",
+            "dataController": "QorteQs",
+            "privacyLink": "https://qorteqs.com/privacy",
+            "wildcardMatch": "0"
+        },
+        {
+            "id": "f85d0472-8b0f-4d1b-ac23-f4ba1b6b5d75",
+            "category": "Functional",
+            "cookie": "nn_consent",
+            "domain": "",
+            "description": "Set by the QorteQs WordPress plugin when the visitor consents to marketing tracking in the site's cookie banner, and deleted when they refuse. Lets the site's server know the visitor's choice before sending their activity to QorteQs.",
+            "retentionPeriod": "30 days",
+            "dataController": "QorteQs",
+            "privacyLink": "https://qorteqs.com/privacy",
+            "wildcardMatch": "0"
+        },
+        {
+            "id": "88453b87-350b-4d93-91f1-d9e683a4b6a1",
+            "category": "Marketing",
+            "cookie": "nn_ck",
+            "domain": "",
+            "description": "Local storage key set by the QorteQs email marketing tracker, only after consent, when the visitor arrives from a link in an email: key of the recognised contact, so that their visits are attached to their contact.",
+            "retentionPeriod": "Persistent",
+            "dataController": "QorteQs",
+            "privacyLink": "https://qorteqs.com/privacy",
             "wildcardMatch": "0"
         }
     ]
